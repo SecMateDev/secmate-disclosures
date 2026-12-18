@@ -1,12 +1,13 @@
 # Vulnerabilities Discovered with SecMate
 
 ![Public disclosures](https://img.shields.io/badge/public_disclosures-87-1f6feb)
-![CVEs](https://img.shields.io/badge/CVEs-64-b42318)
+![CVEs](https://img.shields.io/badge/CVEs-66-b42318)
+![Under coordinated disclosure](https://img.shields.io/badge/under_coordinated_disclosure-2-b45309)
 ![Vendors](https://img.shields.io/badge/vendors-23-59636e)
 
 This repository is the public, searchable index of vulnerabilities discovered by the SecMate research team using [SecMate](https://secmate.dev), our code security analysis platform.
 
-The findings affect third-party open-source projects and vendor software. Each entry links to the complete disclosure on [secmate.dev](https://secmate.dev/disclosures) and, when available, its associated article on the [SecMate research blog](https://blog.secmate.dev).
+The findings affect third-party open-source projects and vendor software. Each published entry links to the complete disclosure on [secmate.dev](https://secmate.dev/disclosures) and, when available, its associated article on the [SecMate research blog](https://blog.secmate.dev).
 
 ## Methodology
 
@@ -38,6 +39,15 @@ The research documented here in 2025 and 2026 primarily used the open-weight [`g
 ### Conference talks
 
 - [From USB to ESP: Security Vulnerabilities in Espressif Firmware](https://lehack.org/2026/tracks/conferences/) — leHACK 2026, Maxime Rossi Bellom and Ramtine Tofighi Shirazi
+
+## Under coordinated disclosure
+
+Technical details will follow the vendor’s advisory. These records are listed separately from published advisories.
+
+| Record | Vendor | CVE |
+|---|---|---|
+| [SECMATE-2026-0048](disclosures/SECMATE-2026-0048.md) | AMD | CVE-2026-40681 |
+| [SECMATE-2026-0049](disclosures/SECMATE-2026-0049.md) | AMD | CVE-2026-40667 |
 
 ## Disclosures
 
