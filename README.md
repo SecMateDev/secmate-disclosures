@@ -1,8 +1,7 @@
 # Vulnerabilities Discovered with SecMate
 
-![Public disclosures](https://img.shields.io/badge/public_disclosures-87-1f6feb)
+![Public disclosures](https://img.shields.io/badge/public_disclosures-89-1f6feb)
 ![CVEs](https://img.shields.io/badge/CVEs-66-b42318)
-![Under coordinated disclosure](https://img.shields.io/badge/under_coordinated_disclosure-2-b45309)
 ![Vendors](https://img.shields.io/badge/vendors-23-59636e)
 
 This repository is the public, searchable index of vulnerabilities discovered by the SecMate research team using [SecMate](https://secmate.dev), our code security analysis platform.
